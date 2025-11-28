@@ -1,0 +1,16 @@
+{
+  "name": "touch_qq_space",
+  "version": "1.0.0",
+  "description": "使用 Playwright 登录一个 QQ 并依次访问 access_qq.txt 中的 QQ 空间",
+  "main": "visit_qzone.js",
+  "scripts": {
+    "visit": "node visit_qzone.js --file access_qq.txt --repeat 3"
+  },
+  "keywords": ["qq", "qzone", "playwright", "automation"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
