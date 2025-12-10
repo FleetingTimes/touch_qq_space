@@ -19,7 +19,7 @@
 - 干运行（不启动浏览器，仅打印访问计划）：
   - `node visit_qzone.js --file access_qq.txt --repeat 2 --dry-run true`
 - 本地登录并访问（可视化浏览器）：
-  - `node visit_qzone.js --file access_qq.txt --repeat 3 --interval 8 --jitter 4 --headless false --channel chrome`
+  - `node visit_qzone.js --file access_qq.txt --repeat 14000 --interval 2 --jitter 1 --headless false --channel chrome`
 
 ## 云服务器部署（Ubuntu 22.04）
 - 推荐目录：`/var/apps/qzone-visit`（避免影响主站 `/var/www/app`）
